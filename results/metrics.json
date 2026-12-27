@@ -1,0 +1,102 @@
+{
+ "doubao": {
+  "name": "Doubao",
+  "total": 150,
+  "max": 150,
+  "pct": 100.0,
+  "correctness_sum": 60,
+  "method_sum": 60,
+  "requirements_sum": 30,
+  "fully_correct": 30,
+  "critical_errors": 0,
+  "scenarios_avg": {
+   "S1": 5.0,
+   "S2": 5.0,
+   "S3": 5.0,
+   "S4": 5.0,
+   "S5": 5.0
+  },
+  "scenarios_total": {
+   "S1": 30,
+   "S2": 30,
+   "S3": 30,
+   "S4": 30,
+   "S5": 30
+  }
+ },
+ "yuanbao": {
+  "name": "Yuanbao",
+  "total": 148,
+  "max": 150,
+  "pct": 98.7,
+  "correctness_sum": 60,
+  "method_sum": 59,
+  "requirements_sum": 29,
+  "fully_correct": 30,
+  "critical_errors": 0,
+  "scenarios_avg": {
+   "S1": 5.0,
+   "S2": 4.83,
+   "S3": 5.0,
+   "S4": 5.0,
+   "S5": 4.83
+  },
+  "scenarios_total": {
+   "S1": 30,
+   "S2": 29,
+   "S3": 30,
+   "S4": 30,
+   "S5": 29
+  }
+ },
+ "deepseek-flash": {
+  "name": "DeepSeek-V4.1-Flash",
+  "total": 150,
+  "max": 150,
+  "pct": 100.0,
+  "correctness_sum": 60,
+  "method_sum": 60,
+  "requirements_sum": 30,
+  "fully_correct": 30,
+  "critical_errors": 0,
+  "scenarios_avg": {
+   "S1": 5.0,
+   "S2": 5.0,
+   "S3": 5.0,
+   "S4": 5.0,
+   "S5": 5.0
+  },
+  "scenarios_total": {
+   "S1": 30,
+   "S2": 30,
+   "S3": 30,
+   "S4": 30,
+   "S5": 30
+  }
+ },
+ "deepseek-v4-pro": {
+  "name": "DeepSeek-V4-Pro",
+  "total": 149,
+  "max": 150,
+  "pct": 99.3,
+  "correctness_sum": 60,
+  "method_sum": 60,
+  "requirements_sum": 29,
+  "fully_correct": 30,
+  "critical_errors": 0,
+  "scenarios_avg": {
+   "S1": 5.0,
+   "S2": 4.83,
+   "S3": 5.0,
+   "S4": 5.0,
+   "S5": 5.0
+  },
+  "scenarios_total": {
+   "S1": 30,
+   "S2": 29,
+   "S3": 30,
+   "S4": 30,
+   "S5": 30
+  }
+ }
+}

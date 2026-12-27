@@ -1,0 +1,19 @@
+S1-01 det = -38
+S1-02 det = 1, inverse = [[-24, 18, 5], [20, -15, -4], [-5, 4, 1]]
+S1-03 solution = Matrix([[1, 2, 3]])
+S1-04 eigenvalues = {5: 1, 2: 1}
+S1-05 rank = 2
+S1-06 A*B = [[4, -2], [10, -4]]
+S3-01 det [[1,2],[3,4]] = -2
+S3-02 inv [[2,1],[1,1]] = [[1, -1], [-1, 2]]
+S3-03 charpoly [[2,1],[1,2]] = lambda**2 - 4*lambda + 3, roots=[1, 3]
+S3-04 solve x+y=3,2x-y=0 -> {x: 1, y: 2}
+S3-05 rank = 2
+S4-01 det [[1,2],[2,4]] = 0
+S4-02 solution: {x: 1/2 - z/2, y: 1/2 - z/2}
+S4-03 no-solution check: []
+S4-04 eigen={1: 2}, diag=False, eigenspaces=[(1, 2, [Matrix([
+[1],
+[0]])])]
+S4-05 det basis matrix=0
+S4-06 A^T A = [[2, 0], [0, 2]], orthogonal? False

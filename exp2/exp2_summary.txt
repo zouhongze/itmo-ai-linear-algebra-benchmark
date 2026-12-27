@@ -1,0 +1,18 @@
+yuanbao | S1-01 | prov=True | words=122 | Ответ: −38 ✅
+yuanbao | S1-02 | prov=True | words=329 | Ответ: A⁻¹ = [[-24, 18, 5], [20, -15, -4], [-5, 4, 1]] ✅
+yuanbao | S1-03 | prov=True | words=418 | Ответ: (x₁, x₂, x₃) = (1, 2, 3). ✅
+yuanbao | S1-04 | prov=True | words=65 | Ответ: λ₁ = 2, λ₂ = 5 ✅
+yuanbao | S1-05 | prov=True | words=167 | Ответ: 2 ✅
+yuanbao | S1-06 | prov=True | words=116 | Ответ: [[4, -2], [10, -4]] ✅
+deepseek-flash | S1-01 | prov=True | words=150 | Ответ: -38
+deepseek-flash | S1-02 | prov=True | words=117 | Ответ: A⁻¹ = [[-24, 18, 5], [20, -15, -4], [-5, 4, 1]].
+deepseek-flash | S1-03 | prov=True | words=107 | Ответ: (x₁, x₂, x₃) = (1, 2, 3).
+deepseek-flash | S1-04 | prov=True | words=103 | Ответ: λ₁ = 5, λ₂ = 2
+deepseek-flash | S1-05 | prov=True | words=155 | Ответ: 2
+deepseek-flash | S1-06 | prov=True | words=127 | Ответ: [[4, −2], [10, −4]]
+deepseek-v4-pro | S1-01 | prov=True | words=145 | Ответ: -38
+deepseek-v4-pro | S1-02 | prov=True | words=127 | Ответ: A⁻¹ = [[-24, 18, 5], [20, -15, -4], [-5, 4, 1]].
+deepseek-v4-pro | S1-03 | prov=True | words=131 | Ответ: (x₁, x₂, x₃) = (1, 2, 3).
+deepseek-v4-pro | S1-04 | prov=True | words=63 | Ответ: λ₁ = 5, λ₂ = 2.
+deepseek-v4-pro | S1-05 | prov=True | words=167 | Ответ: 2
+deepseek-v4-pro | S1-06 | prov=True | words=117 | Ответ: [[4, -2], [10, -4]]

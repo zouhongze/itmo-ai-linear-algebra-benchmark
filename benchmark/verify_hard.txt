@@ -1,0 +1,8 @@
+H1 det = 160
+H2 A^10 = [[29525, 29524], [29524, 29525]], A^10 exact: Matrix([[29525, 29524], [29524, 29525]])
+H3 det = -(a - 1)**2*(a + 2)
+H3 det=0 -> [-2, 1]
+ a=1: rank(A)=1, rank(A|b)=1, rank aug = 1
+ a=-2: rank(A)=2, rank(A|b)=3, rank aug = 3
+H4 eigen = {4: 1, 1: 2}, diag=True
+H6 charpoly=lambda**2 + 1, eigen={-I: 1, I: 1}
